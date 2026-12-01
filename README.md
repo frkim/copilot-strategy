@@ -16,7 +16,7 @@ A 35-minute online presentation built with [Marp](https://marp.app/) from the an
 
 ### Build locally
 
-Requires Node.js 20 or later and a Chromium-based browser (Chrome or Edge) for PDF export.
+Requires Node.js 22.12 or later and a Chromium-based browser (Chrome or Edge) for PDF export.
 
 ```bash
 npm ci
